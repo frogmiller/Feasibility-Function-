@@ -1,6 +1,6 @@
 # Reaction Feasibility Search
 
-`thebigone.py` looks through the [Open Reaction Database (ORD)](https://github.com/Open-Reaction-Database/ord-data) for reactions that use two given reactants, then gives each match a simple feasibility score. The score combines how close the reaction temperature is to ambient, the reported yield, and whether the reactants can be bought.
+`Feasibility_fxn_final.py` looks through the [Open Reaction Database (ORD)](https://github.com/Open-Reaction-Database/ord-data) for reactions that use two given reactants, then gives each match a simple feasibility score. The score combines how close the reaction temperature is to ambient, the reported yield, and whether the reactants can be bought.
 
 ## Requirements
 
